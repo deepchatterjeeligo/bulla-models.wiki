@@ -2,7 +2,7 @@ To extract the bulla models in the SNANA 3 column format
 
 - ensure that you have pulled submodules. This will get the files from the [kilonova_models](https://github.com/mbulla/kilonova_models)
 ```
-git submodule pull
+git submodule update --init --recursive
 ```
 
 - run the extract script giving a suitable output directory
